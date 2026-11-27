@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Girish Mahapatra 👋
 
-<!--
-**girish-5957/girish-5957** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science (AI & ML) Undergraduate @ **OUTR, Bhubaneswar**  
+ **Full-Stack | AIML | DSA || CSE (AI&ML) ’28 Undergraduate @ OUTR**  
+ Currently building AI-powered applications and exploring scalable backend systems.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, C++, Java, JavaScript, TypeScript, SQL
+- **Backend:** FastAPI, Node.js, Express.js, REST APIs
+- **Frontend:** React.js, Next.js, HTML, CSS, Tailwind CSS
+- **Databases:** MongoDB, SQLite
+- **AI & Data:** Machine Learning, NLP, Speech AI (STT/TTS), Whisper, NumPy, Pandas, Matplotlib
+- **DevOps & Cloud:** Docker, AWS, Vercel, Linux
+- **Developer Tools:** Git, GitHub, Postman, VS Code
+
+### 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/girish-mahapatra) • [Email](mailto:girishmahapatrabjk@gmail.com)
